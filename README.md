@@ -11,6 +11,12 @@ brew install --cask remove-macai
 
 The cask installs `RemoveMacAI.app`, links the bundled command line tool as `removemacai`, and preserves user data until you remove it with `brew uninstall --zap --cask remove-macai`.
 
+On Homebrew 7 or later, if Homebrew refuses to load the tap, trust it first:
+
+```sh
+brew trust --cask doxy35301-pixel/tap/remove-macai
+```
+
 If the upstream CLI formula (`omlahore/tap/removemacai`) is installed, remove it first so both taps don't link the same `removemacai` command:
 
 ```sh
