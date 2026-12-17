@@ -2,8 +2,7 @@ cask "remove-macai" do
   version "1.4.0-fork.1"
   sha256 "6180f12713b1e170d7eee58d0ffb3c733a30188dcfd2cebc2348df8ec9fd2f17"
 
-  url "https://github.com/doxy35301-pixel/RemoveMacAI-free-pro/releases/download/v#{version}/RemoveMacAI-#{version}-arm64.zip",
-      verified: "github.com/doxy35301-pixel/RemoveMacAI-free-pro/"
+  url "https://github.com/doxy35301-pixel/RemoveMacAI-free-pro/releases/download/v#{version}/RemoveMacAI-#{version}-arm64.zip"
   name "RemoveMacAI"
   desc "Turn off Apple Intelligence and delete its models (Pro unlocked)"
   homepage "https://github.com/doxy35301-pixel/RemoveMacAI-free-pro"
@@ -11,6 +10,7 @@ cask "remove-macai" do
   livecheck do
     url :url
     strategy :github_latest
+    regex(/^v?(\d+(?:\.\d+)*(?:-fork\.\d+)?)$/i)
   end
 
   depends_on arch: :arm64
