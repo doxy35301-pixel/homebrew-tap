@@ -1,6 +1,6 @@
 cask "remove-macai" do
-  version "1.4.0-fork.2"
-  sha256 "d49e1bef4ed105fad44586734d0fbedd2bfbec4b40d936b021acdc7e0d4538bf"
+  version "1.4.0-fork.3"
+  sha256 "adaf0dae6209e691277e36fa360233d842f9bb233e193a9092342ce63caf7475"
 
   url "https://github.com/doxy35301-pixel/RemoveMacAI-free-pro/releases/download/v#{version}/RemoveMacAI-#{version}-arm64.zip"
   name "RemoveMacAI"
